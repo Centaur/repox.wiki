@@ -8,7 +8,7 @@ In Repox，a Connector is bound to an `AsyncHttpClient` instance，it is a conne
 * **maxConnections**：no more connection will be established if exceed this number
 * **maxConnectionsPerHost**：the max connection number one single upstream repo can have 
 * **credentials** ：currently support `BASIC`和`DIGEST` scheme
-* **Use Proxy** ：every connector can use a proxy, see [Manage Proxies](https://github.com/Centaur/repox/wiki/%E9%85%8D%E7%BD%AE%E4%BB%A3%E7%90%86)
+* **Use Proxy** ：every connector can use a proxy, see [Manage Proxies](https://github.com/Centaur/repox/wiki/Manage-Proxies)
 
 If the connection to the upstream repo is slow, set `idleTimeout` larger to avoid unnecessary retry。On the other hand, if the connection is fast, set it smaller to detect `not found` situation earlier.
 
