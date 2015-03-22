@@ -7,7 +7,7 @@ Every repo has these properties：
 * **Base URL**: resolver value in sbt project files
 * **Pure Maven** ：If the request is asking for ivy format, no pure Maven repo will be asked
 * **Get Only** （use Get to get Head）：Nexus does not treat kindly to Head requests，so you can choose use Get to ask for HEAD。According to HTTP spec，HEAD response header should be identical to GET request
-* **Connector** ：see [Manage Connectors](https://github.com/Centaur/repox/wiki/%E9%85%8D%E7%BD%AE%E8%BF%9E%E6%8E%A5%E5%99%A8)
+* **Connector** ：see [Manage Connectors](https://github.com/Centaur/repox/wiki/Manage-Connectors)
 * **Priority**
 Lower number, higher priority
 
