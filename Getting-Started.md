@@ -16,7 +16,7 @@ The cache directory is `~/.repox/storage` ，configurations are saved in `~/.rep
 **We assumes that repox is deployd on server 192.168.0.120**
 ### config
 repox use `akka-persistence` to store configuration data（This is just a choice, we just demo the usage of `akka-persistence`）。
-Open `http://192.168.0.120:8078/admin/admin.html` in your browser so you can modify the config with a web admin。Start from [here](https://github.com/Centaur/repox/wiki/%E9%85%8D%E7%BD%AE%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93)开始
+Open `http://192.168.0.120:8078/admin/admin.html` in your browser so you can modify the config with a web admin。Start from [here](https://github.com/Centaur/repox/wiki/Manage-Upstream-Repos)
 
 ### Password
 The default password is `zhimakaimen` 
