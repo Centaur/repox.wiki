@@ -2,7 +2,7 @@
 
 Repox takes over all sbt data flow, you must add all upstream repos (in sbt project file these repos are called `Resolver`) . You can manage the repos in this page. 
 
-每个仓库拥有以下属性：
+Every repo has these properties：
 * **Name**
 * **Base URL**: resolver value in sbt project files
 * **Pure Maven** ：If the request is asking for ivy format, no pure Maven repo will be asked
