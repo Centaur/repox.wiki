@@ -3,6 +3,6 @@
 Repox depends on AsyncHttpClient to support http/https proxy。A proxy has these properties：
 
 * **Name**
-* **Protocol**: http或https
+* **Protocol**: `http` or `https`
 * **Host**
 * **Port**
